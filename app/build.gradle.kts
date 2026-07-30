@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.payroll"
+    namespace = "com.wesure.payroll"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.example.payroll"
+        applicationId = "com.wesure.payroll"
         minSdk = 24
         targetSdk = 34
         versionCode = 1

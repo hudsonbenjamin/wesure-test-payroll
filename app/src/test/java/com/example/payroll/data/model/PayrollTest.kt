@@ -1,4 +1,4 @@
-package com.example.payroll.data.model
+package com.wesure.payroll.data.model
 
 import org.junit.Assert.assertEquals
 import org.junit.Test
