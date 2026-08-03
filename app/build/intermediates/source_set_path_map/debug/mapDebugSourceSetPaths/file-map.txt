@@ -1,0 +1,63 @@
+com.wesure.payroll.app-core-1.13.1-0 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\053efbc55c9a737fdbfea56ed8e88d48\transformed\core-1.13.1\res
+com.wesure.payroll.app-activity-compose-1.9.1-1 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\0818d80ae247ec1576b27c450a4c26ee\transformed\activity-compose-1.9.1\res
+com.wesure.payroll.app-animation-core-release-2 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\0d60aa63f034f078e91222a4bb42ee2c\transformed\animation-core-release\res
+com.wesure.payroll.app-navigation-compose-2.7.7-3 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\103bbc0c02e483e93311d21c29ede180\transformed\navigation-compose-2.7.7\res
+com.wesure.payroll.app-customview-poolingcontainer-1.0.0-4 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\1220b06bf5972651ad40c416d02ec31f\transformed\customview-poolingcontainer-1.0.0\res
+com.wesure.payroll.app-savedstate-ktx-1.2.1-5 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\19da154beeb52d1f41e7194676e801b5\transformed\savedstate-ktx-1.2.1\res
+com.wesure.payroll.app-ui-release-6 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\1abf7921d6012486dd635bcd8a3d9ad8\transformed\ui-release\res
+com.wesure.payroll.app-ui-geometry-release-7 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\26b245c3fcfdfa689a496135db5d1a15\transformed\ui-geometry-release\res
+com.wesure.payroll.app-lifecycle-viewmodel-release-8 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\26b8f0b4f2ff33251f1c6d918f943057\transformed\lifecycle-viewmodel-release\res
+com.wesure.payroll.app-hilt-navigation-compose-1.2.0-9 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\2e879c80e4d44bf27bde931cf8159515\transformed\hilt-navigation-compose-1.2.0\res
+com.wesure.payroll.app-lifecycle-runtime-ktx-release-10 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\2e9d9cc6052e91e395253782bea43b2c\transformed\lifecycle-runtime-ktx-release\res
+com.wesure.payroll.app-material-icons-extended-release-11 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\30022c16fcfe012fae32a1355ce4fdad\transformed\material-icons-extended-release\res
+com.wesure.payroll.app-startup-runtime-1.1.1-12 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\37b965f8ead2518def94a787b2dca1cb\transformed\startup-runtime-1.1.1\res
+com.wesure.payroll.app-navigation-runtime-ktx-2.7.7-13 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\39eb622787d1ccb2c54fd1c113ae31f4\transformed\navigation-runtime-ktx-2.7.7\res
+com.wesure.payroll.app-material-release-14 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\410c04fb8aff1100606fb8be69a37863\transformed\material-release\res
+com.wesure.payroll.app-ui-test-manifest-1.6.8-15 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\42a64079c52d11108845ba477244621a\transformed\ui-test-manifest-1.6.8\res
+com.wesure.payroll.app-lifecycle-livedata-2.8.4-16 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\556b652c88b691689afd9a7dff77e07d\transformed\lifecycle-livedata-2.8.4\res
+com.wesure.payroll.app-lifecycle-viewmodel-savedstate-2.8.4-17 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\55fde386c289ad4e4f24850ef7a040b6\transformed\lifecycle-viewmodel-savedstate-2.8.4\res
+com.wesure.payroll.app-annotation-experimental-1.4.0-18 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\56006aea8a73216538e1f3fc747ef9b0\transformed\annotation-experimental-1.4.0\res
+com.wesure.payroll.app-ui-text-release-19 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\563ab6be3c51e69ce140f1ef1946882e\transformed\ui-text-release\res
+com.wesure.payroll.app-activity-ktx-1.9.1-20 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\5ad16afb17ccb97768374515a85b5397\transformed\activity-ktx-1.9.1\res
+com.wesure.payroll.app-runtime-saveable-release-21 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\6a695afda7b87a8db50d06978c6f231e\transformed\runtime-saveable-release\res
+com.wesure.payroll.app-savedstate-1.2.1-22 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\6eb06c068d635d977c4a9129c57ae6b9\transformed\savedstate-1.2.1\res
+com.wesure.payroll.app-core-ktx-1.13.1-23 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\71ebf22a83f417ba6912e0a00e5882ef\transformed\core-ktx-1.13.1\res
+com.wesure.payroll.app-ui-tooling-data-release-24 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\900e5115a472523e0f24e3dc9b47146c\transformed\ui-tooling-data-release\res
+com.wesure.payroll.app-core-runtime-2.2.0-25 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\92dc88e30e342e067bcf36abbd0662f8\transformed\core-runtime-2.2.0\res
+com.wesure.payroll.app-hilt-navigation-1.2.0-26 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\9a9e6c6a4418f327c4823f23efbdad9c\transformed\hilt-navigation-1.2.0\res
+com.wesure.payroll.app-profileinstaller-1.3.1-27 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\9f609e8fed94ed3a49f97957d945cec8\transformed\profileinstaller-1.3.1\res
+com.wesure.payroll.app-emoji2-1.3.0-28 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\9ffaff2f04a34dbf49a6575f8e340c3d\transformed\emoji2-1.3.0\res
+com.wesure.payroll.app-material-ripple-release-29 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\a4f15b89358ee510517a777269884f9d\transformed\material-ripple-release\res
+com.wesure.payroll.app-lifecycle-process-2.8.4-30 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\ac15bb7b4f829844e1611ae859fa7ab4\transformed\lifecycle-process-2.8.4\res
+com.wesure.payroll.app-ui-tooling-release-31 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\ad06a810651cc570ba12df88b253fc59\transformed\ui-tooling-release\res
+com.wesure.payroll.app-lifecycle-viewmodel-compose-release-32 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\ad367c55e11acd1b71ac2aba8901c753\transformed\lifecycle-viewmodel-compose-release\res
+com.wesure.payroll.app-navigation-common-2.7.7-33 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\adfddc5b9bd09f3d0fcf5f3680c90711\transformed\navigation-common-2.7.7\res
+com.wesure.payroll.app-navigation-common-ktx-2.7.7-34 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\af32c2fabaa7b55448035f380e50fa5f\transformed\navigation-common-ktx-2.7.7\res
+com.wesure.payroll.app-sqlite-framework-2.4.0-35 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\b4b83ff071a3760f876194092c50319d\transformed\sqlite-framework-2.4.0\res
+com.wesure.payroll.app-fragment-1.5.1-36 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\b5f2936dec9273aa4066b7d78f750811\transformed\fragment-1.5.1\res
+com.wesure.payroll.app-ui-graphics-release-37 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\bb60b964bb97bd5c4bbab116cfcab707\transformed\ui-graphics-release\res
+com.wesure.payroll.app-animation-release-38 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\befac979c9af5427c536524f1e51fac4\transformed\animation-release\res
+com.wesure.payroll.app-ui-tooling-preview-release-39 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\c57aeb58ecb5ea709fefe4a939a948ab\transformed\ui-tooling-preview-release\res
+com.wesure.payroll.app-lifecycle-viewmodel-ktx-2.8.4-40 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\ca2f0e515d3f2f5d0c10e1d20c011feb\transformed\lifecycle-viewmodel-ktx-2.8.4\res
+com.wesure.payroll.app-lifecycle-livedata-core-2.8.4-41 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\cf7070c0f90f5dc6f7e1ceeccd84ebac\transformed\lifecycle-livedata-core-2.8.4\res
+com.wesure.payroll.app-material3-release-42 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\d0f87db91dea3c3de96022bd95964002\transformed\material3-release\res
+com.wesure.payroll.app-sqlite-2.4.0-43 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\d4d2ae5f0a1f3c64570f1eb28db9477d\transformed\sqlite-2.4.0\res
+com.wesure.payroll.app-ui-unit-release-44 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\d8cc673aa17111ef471905e2378c801d\transformed\ui-unit-release\res
+com.wesure.payroll.app-lifecycle-livedata-core-ktx-2.8.4-45 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\dea6e28cf70fcd1feb6d791bc11bdeba\transformed\lifecycle-livedata-core-ktx-2.8.4\res
+com.wesure.payroll.app-lifecycle-runtime-release-46 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\e15725f78ae3a75ad90471edbd943fea\transformed\lifecycle-runtime-release\res
+com.wesure.payroll.app-activity-1.9.1-47 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\e375a4bcc3c8c5ecfab11161d0889e50\transformed\activity-1.9.1\res
+com.wesure.payroll.app-runtime-release-48 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\e7b4b52e92df7baf2233c237dc3909cd\transformed\runtime-release\res
+com.wesure.payroll.app-navigation-runtime-2.7.7-49 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\e923418948c5ed881db4da9545610779\transformed\navigation-runtime-2.7.7\res
+com.wesure.payroll.app-ui-util-release-50 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\ec3383858de908f6fd1955c61e8f7e8d\transformed\ui-util-release\res
+com.wesure.payroll.app-foundation-release-51 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\ed181479b851cf8c5eeff4253654de1c\transformed\foundation-release\res
+com.wesure.payroll.app-room-runtime-2.6.1-52 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\ef12ab992e0e0e4b6bd217ca8c523506\transformed\room-runtime-2.6.1\res
+com.wesure.payroll.app-material-icons-core-release-53 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\f4cbea82de6eaf6a357e4d72ed172264\transformed\material-icons-core-release\res
+com.wesure.payroll.app-room-ktx-2.6.1-54 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\fac3cf676088ba6f5ede4be6b855c2d4\transformed\room-ktx-2.6.1\res
+com.wesure.payroll.app-foundation-layout-release-55 C:\Users\Hudson Hanz\.gradle\caches\8.10.2\transforms\fc0b8177c4c7e52edb9b5f83d997f0f1\transformed\foundation-layout-release\res
+com.wesure.payroll.app-pngs-56 D:\Wesure\PayrollManagement\app\build\generated\res\pngs\debug
+com.wesure.payroll.app-resValues-57 D:\Wesure\PayrollManagement\app\build\generated\res\resValues\debug
+com.wesure.payroll.app-packageDebugResources-58 D:\Wesure\PayrollManagement\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.wesure.payroll.app-packageDebugResources-59 D:\Wesure\PayrollManagement\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.wesure.payroll.app-debug-60 D:\Wesure\PayrollManagement\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.wesure.payroll.app-debug-61 D:\Wesure\PayrollManagement\app\src\debug\res
+com.wesure.payroll.app-main-62 D:\Wesure\PayrollManagement\app\src\main\res

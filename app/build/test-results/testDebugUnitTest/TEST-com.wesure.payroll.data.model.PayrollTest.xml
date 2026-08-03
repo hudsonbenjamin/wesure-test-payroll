@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.wesure.payroll.data.model.PayrollTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-07-30T11:27:47" hostname="DESKTOP-41V9S7G" time="0.021">
+  <properties/>
+  <testcase name="payroll summary matches the spec example" classname="com.wesure.payroll.data.model.PayrollTest" time="0.019"/>
+  <testcase name="exempt employee has no tax regardless of wages" classname="com.wesure.payroll.data.model.PayrollTest" time="0.0"/>
+  <testcase name="wages at or under 1000 have no tax" classname="com.wesure.payroll.data.model.PayrollTest" time="0.0"/>
+  <testcase name="wages exactly at 1000 are not taxed (strictly greater than rule)" classname="com.wesure.payroll.data.model.PayrollTest" time="0.0"/>
+  <testcase name="non-exempt wages over 1000 are taxed at 5 percent" classname="com.wesure.payroll.data.model.PayrollTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
